@@ -42,7 +42,7 @@ int main() {
             sprintf(s[i].result, "Fail");
     }
 
-    printf("\n----- Student Result -----\n");
+    printf("\nStudent Result\n");
 
     for(i = 0; i < n; i++) {
         printf("\nRoll No: %d", s[i].roll);
